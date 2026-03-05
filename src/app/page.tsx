@@ -134,6 +134,7 @@ export default function LandingPage() {
           imageAlt="Professional video editing studio setup"
           useInvertedBackground={false}
           mediaAnimation="slide-up"
+          metricsAnimation="slide-up"
         />
       </div>
 
