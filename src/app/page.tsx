@@ -162,7 +162,7 @@ export default function LandingPage() {
           title="Ready to Start Your Project?"
           description="Have a project in mind? I'd love to discuss how I can bring your vision to life with professional editing and creative direction. Let's create something amazing together."
           buttons={[
-            { text: "Contact Me", href: "mailto:hello@videostudio.com" },
+            { text: "Start a Project", href: "mailto:hello@videostudio.com" },
             { text: "View More Work", href: "#work" }
           ]}
           background={{ variant: "plain" }}
